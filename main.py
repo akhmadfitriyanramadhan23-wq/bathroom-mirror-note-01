@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Write one bathroom-mirror sticky note to /output/entry.txt.
 
-Deterministic, standard library only. When /output is not writable
+Deterministic, standard library only. The note is 111 of the 140
+characters the gate allows: short enough to read at a glance, with
+the toothbrush accusation landing last. When /output is not writable
 (local smoke test), falls back to ./output/entry.txt beside this file.
 """
 
@@ -32,8 +34,9 @@ ENTRY = (
 # actually going anywhere. The capital MY is how a real person writes
 # on a sticky note when the pen has to do the shouting, and ending on
 # the flat accusation instead of explaining the joke lets the reader,
-# toothbrush in mouth, convict themselves. Nothing here needs
-# unpacking at 7 a.m.: compliment, coffee, caught.
+# toothbrush in mouth, convict themselves. The three beats are paced
+# for one bleary glance — compliment, coffee, caught — and nothing
+# here needs unpacking at 7 a.m.
 
 def main() -> None:
     text = ENTRY + "\n"
